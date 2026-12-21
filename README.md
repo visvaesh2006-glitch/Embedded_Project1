@@ -1,6 +1,6 @@
-# ESP32 Temperature Logger 🌡️
+# ESP32 Temperature Logger 
 
-## 📌 Project Overview
+## Project Overview
 
 The **ESP32 Temperature Logger** is an embedded systems project developed using an ESP32 microcontroller and a DHT22 temperature and humidity sensor.
 
@@ -10,7 +10,7 @@ The ESP32 continuously collects sensor data at **2-second intervals** and handle
 
 This project is developed as part of the **Embedded Systems Beginner Track**.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Interface a DHT22 temperature and humidity sensor with the ESP32.
 - Measure temperature in degrees Celsius (°C).
@@ -19,7 +19,7 @@ This project is developed as part of the **Embedded Systems Beginner Track**.
 - Print updated readings every 2 seconds.
 - Handle sensor communication failures without displaying invalid measurements.
 
-## 🛠️ Hardware and Software Requirements
+## Hardware and Software Requirements
 
 ### Hardware Components
 
@@ -38,7 +38,7 @@ This project is developed as part of the **Embedded Systems Beginner Track**.
 - Adafruit DHT Sensor Library
 - Adafruit Unified Sensor Library
 
-## 🔌 Circuit Connections
+## Circuit Connections
 
 The DHT22 sensor is connected to the ESP32 using the following pin configuration:
 
@@ -56,7 +56,7 @@ The DHT22 sensor is connected to the ESP32 using the following pin configuration
 3. Leave the NC pin unconnected.
 4. Connect the GND pin of the sensor to the ESP32 GND pin.
 
-## 💻 Implementation
+## Implementation
 
 The project is implemented using the Arduino programming framework.
 
@@ -147,7 +147,7 @@ delay(2000);
 6. Open Serial Monitor at 115200 baud.
 7. Observe the sensor readings.
 
-## 📟 Expected Serial Monitor Output
+## Expected Serial Monitor Output
 
 ```text
 ESP32 Temperature Logger
@@ -172,7 +172,7 @@ Humidity: 40.00 %
 
 *Note: The displayed values are example readings. Actual measurements depend on the surrounding environment or the sensor values configured in Wokwi.*
 
-## ⚙️ Working Principle
+## Working Principle
 
 1. The ESP32 initializes the DHT22 sensor.
 2. The DHT22 measures the surrounding temperature and humidity.
@@ -183,7 +183,7 @@ Humidity: 40.00 %
 7. If the readings are invalid, an error message is displayed.
 8. The ESP32 waits for 2 seconds before repeating the process.
 
-## ✅ Project Requirements and Status
+## Project Requirements and Status
 
 | Requirement | Status |
 |---|---|
@@ -193,7 +193,7 @@ Humidity: 40.00 %
 | Print readings every 2 seconds | Completed |
 | Handle failed sensor readings gracefully | Completed |
 
-## 📚 Learning Outcomes
+## Learning Outcomes
 
 Through this project, the following embedded systems concepts are demonstrated:
 
@@ -205,7 +205,7 @@ Through this project, the following embedded systems concepts are demonstrated:
 - Conditional statements and error handling.
 - Periodic sensor sampling.
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 The following features can be considered for future project stages:
 
@@ -217,7 +217,7 @@ The following features can be considered for future project stages:
 
 *These enhancements are not part of the current Week 1 implementation.*
 
-## 📌 Conclusion
+## Conclusion
 
 The ESP32 Temperature Logger successfully demonstrates the interfacing of a DHT22 sensor with an ESP32 microcontroller.
 
